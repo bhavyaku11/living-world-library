@@ -1,0 +1,446 @@
+[
+  {
+    "id": "mi-bg-b600b8ceda9433f2",
+    "page": "Home",
+    "name": "Hero \u00b7 desktop",
+    "kind": "video",
+    "file": "plates/b600b8ceda9433f2.mp4",
+    "thumb": "thumbs/b600b8ceda9433f2.webp",
+    "source": "public/assets/hero_section_laptop-B-Djz1j3.mp4",
+    "preview": "mood-studio/stills/home-preview.webp"
+  },
+  {
+    "id": "mi-bg-b600b8ceda9433f2-frame",
+    "page": "Home",
+    "name": "Hero \u00b7 clean frame",
+    "kind": "frame",
+    "file": "mood-studio/stills/home-desktop-frame.webp",
+    "thumb": "mood-studio/stills/home-preview.webp",
+    "source": "public/assets/hero_section_laptop-B-Djz1j3.mp4 (frame at 50% of video duration; desktop composition)"
+  },
+  {
+    "id": "mi-bg-65de524fb5201343",
+    "page": "Home",
+    "name": "Hero \u00b7 mobile",
+    "kind": "video",
+    "file": "plates/65de524fb5201343.mp4",
+    "thumb": "thumbs/65de524fb5201343.webp",
+    "source": "public/assets/hero_section_mobile-BYZ1DEgy.mp4",
+    "preview": "mood-studio/stills/home-mobile-preview.webp"
+  },
+  {
+    "id": "mi-bg-29c6d92627d7c8ad",
+    "page": "Home",
+    "name": "Scrolling sheet",
+    "kind": "still",
+    "file": "plates/29c6d92627d7c8ad.webp",
+    "thumb": "thumbs/29c6d92627d7c8ad.webp",
+    "source": "public/assets/longBg-B8NDvaWx.webp"
+  },
+  {
+    "id": "mi-bg-b28b6ec297e57975",
+    "page": "Competitions",
+    "name": "Hero banners",
+    "kind": "video",
+    "file": "plates/b28b6ec297e57975.mp4",
+    "thumb": "thumbs/b28b6ec297e57975.webp",
+    "source": "public/assets/hero-B6UfovGs.mp4",
+    "preview": "mood-studio/stills/competitions-preview.webp"
+  },
+  {
+    "id": "mi-bg-b28b6ec297e57975-frame",
+    "page": "Competitions",
+    "name": "Banners \u00b7 desktop frame",
+    "kind": "frame",
+    "file": "mood-studio/stills/competitions-desktop-frame.webp",
+    "thumb": "mood-studio/stills/competitions-preview.webp",
+    "source": "public/assets/hero-B6UfovGs.mp4 (frame at 50% of video duration; desktop composition)"
+  },
+  {
+    "id": "mi-bg-90f1f5374c8e7d5d",
+    "page": "Competitions",
+    "name": "Card rays",
+    "kind": "still",
+    "file": "plates/90f1f5374c8e7d5d.webp",
+    "thumb": "thumbs/90f1f5374c8e7d5d.webp",
+    "source": "public/assets/card-bg-C8hXNeOY.webp"
+  },
+  {
+    "id": "mi-bg-8711c470111dbb4d",
+    "page": "Competitions",
+    "name": "Halftone texture",
+    "kind": "still",
+    "file": "plates/8711c470111dbb4d.webp",
+    "thumb": "thumbs/8711c470111dbb4d.webp",
+    "source": "public/assets/halftone-tE7M92Ob.webp"
+  },
+  {
+    "id": "mi-bg-8ca3e7aa2c428102",
+    "page": "Accommodation",
+    "name": "Hero waveform",
+    "kind": "video",
+    "file": "plates/8ca3e7aa2c428102.webm",
+    "thumb": "thumbs/8ca3e7aa2c428102.webp",
+    "source": "public/assets/hero-C7vpYokA.webm"
+  },
+  {
+    "id": "mi-bg-3fdbe4ce53d28502",
+    "page": "Multicities",
+    "name": "Stamp \u00b7 desktop",
+    "kind": "still",
+    "file": "plates/3fdbe4ce53d28502.jpg",
+    "thumb": "thumbs/3fdbe4ce53d28502.webp",
+    "source": "public/assets/Rectangle 359-D03V6pGr.jpg"
+  },
+  {
+    "id": "mi-bg-34dee19d0d33d014",
+    "page": "Multicities",
+    "name": "Stamp \u00b7 mobile",
+    "kind": "still",
+    "file": "plates/34dee19d0d33d014.png",
+    "thumb": "thumbs/34dee19d0d33d014.webp",
+    "source": "public/assets/RectanglePhone-CUtpJLJ2.png"
+  },
+  {
+    "id": "mi-bg-29eb45fc7dfeb9ab",
+    "page": "Multicities",
+    "name": "Long sheet \u00b7 desktop",
+    "kind": "still",
+    "file": "plates/29eb45fc7dfeb9ab.webp",
+    "thumb": "thumbs/29eb45fc7dfeb9ab.webp",
+    "source": "public/assets/desktoplongbackground-Cpt-kN4b.webp"
+  },
+  {
+    "id": "mi-bg-a6c691344791a9b0",
+    "page": "Multicities",
+    "name": "Long sheet \u00b7 mobile",
+    "kind": "still",
+    "file": "plates/a6c691344791a9b0.webp",
+    "thumb": "thumbs/a6c691344791a9b0.webp",
+    "source": "public/assets/mobilelongbackground-DeOLFFvc.webp"
+  },
+  {
+    "id": "mi-bg-d25c42073715451b",
+    "page": "Public relations",
+    "name": "Hero illustration",
+    "kind": "still",
+    "file": "plates/d25c42073715451b.webp",
+    "thumb": "thumbs/d25c42073715451b.webp",
+    "source": "public/assets/background-DqFwXbO6.webp"
+  },
+  {
+    "id": "mi-bg-326d12f3092becb1",
+    "page": "Public relations",
+    "name": "Long sheet",
+    "kind": "still",
+    "file": "plates/326d12f3092becb1.webp",
+    "thumb": "thumbs/326d12f3092becb1.webp",
+    "source": "public/assets/longbg-rQxAdQJA.webp"
+  },
+  {
+    "id": "mi-bg-5ad80269732c247a",
+    "page": "Public relations",
+    "name": "Starburst",
+    "kind": "still",
+    "file": "plates/5ad80269732c247a.webp",
+    "thumb": "thumbs/5ad80269732c247a.webp",
+    "source": "public/assets/starburst_bg-BG-Lo6OL.webp"
+  },
+  {
+    "id": "mi-bg-097b284964b39d80",
+    "page": "Public relations",
+    "name": "Dark texture",
+    "kind": "still",
+    "file": "plates/097b284964b39d80.webp",
+    "thumb": "thumbs/097b284964b39d80.webp",
+    "source": "public/assets/Rectangle 547-XcHuUhkx.webp"
+  },
+  {
+    "id": "mi-bg-e8308a3f0e8e13f1",
+    "page": "Contingent leader",
+    "name": "Spotlight artwork",
+    "kind": "still",
+    "file": "plates/e8308a3f0e8e13f1.jpg",
+    "thumb": "thumbs/e8308a3f0e8e13f1.webp",
+    "source": "public/assets/hero-B5EuGkM4.jpg"
+  },
+  {
+    "id": "mi-bg-359cf8b8b1a19270",
+    "page": "Contingent leader",
+    "name": "Blue ornament",
+    "kind": "still",
+    "file": "plates/359cf8b8b1a19270.webp",
+    "thumb": "thumbs/359cf8b8b1a19270.webp",
+    "source": "public/assets/bg-blue-C6Ao9jHv.webp"
+  },
+  {
+    "id": "mi-bg-47cd193cd614dd3f",
+    "page": "MI Creator",
+    "name": "Hero backdrop",
+    "kind": "still",
+    "file": "plates/47cd193cd614dd3f.webp",
+    "thumb": "thumbs/47cd193cd614dd3f.webp",
+    "source": "public/assets/hero-bg-CfZp7cdS.webp"
+  },
+  {
+    "id": "mi-bg-25f035d4bb4a5d7a",
+    "page": "MI Creator",
+    "name": "Stage layer",
+    "kind": "still",
+    "file": "plates/25f035d4bb4a5d7a.webp",
+    "thumb": "thumbs/25f035d4bb4a5d7a.webp",
+    "source": "public/assets/hero-stage-BZpOuIPF.webp"
+  },
+  {
+    "id": "mi-bg-09f37c60dbaae4ce",
+    "page": "MI Creator",
+    "name": "Atmosphere texture",
+    "kind": "still",
+    "file": "plates/09f37c60dbaae4ce.webp",
+    "thumb": "thumbs/09f37c60dbaae4ce.webp",
+    "source": "public/assets/bg-5pllq4Ix.webp"
+  },
+  {
+    "id": "mi-bg-b7634097638a80b3",
+    "page": "Indigo Art Project",
+    "name": "Hero \u00b7 desktop",
+    "kind": "video",
+    "file": "plates/b7634097638a80b3.mp4",
+    "thumb": "thumbs/b7634097638a80b3.webp",
+    "source": "public/assets/hero-BM1PgE_O.mp4"
+  },
+  {
+    "id": "mi-bg-a33059506ae2572d",
+    "page": "Indigo Art Project",
+    "name": "Hero \u00b7 mobile",
+    "kind": "video",
+    "file": "plates/a33059506ae2572d.mp4",
+    "thumb": "thumbs/a33059506ae2572d.webp",
+    "source": "public/assets/hero-720-SR3saycE.mp4"
+  },
+  {
+    "id": "mi-bg-d5e44f3cc9eec78a",
+    "page": "Indigo Art Project",
+    "name": "Backdrop texture",
+    "kind": "still",
+    "file": "plates/d5e44f3cc9eec78a.webp",
+    "thumb": "thumbs/d5e44f3cc9eec78a.webp",
+    "source": "public/assets/bg-background-2-CWRaS_8s.webp"
+  },
+  {
+    "id": "mi-bg-f45abad7eaa1689b",
+    "page": "Indigo Art Project",
+    "name": "Wall texture",
+    "kind": "still",
+    "file": "plates/f45abad7eaa1689b.webp",
+    "thumb": "thumbs/f45abad7eaa1689b.webp",
+    "source": "public/assets/bg-image-121-Bv1BN4Uu.webp"
+  },
+  {
+    "id": "mi-bg-016f3c52fb6a7001",
+    "page": "Indigo Art Project",
+    "name": "Monochrome layer",
+    "kind": "still",
+    "file": "plates/016f3c52fb6a7001.webp",
+    "thumb": "thumbs/016f3c52fb6a7001.webp",
+    "source": "public/assets/bg-1-BKzTqHag.webp"
+  },
+  {
+    "id": "mi-bg-f401fe47766e8834",
+    "page": "CCP portal",
+    "name": "Purple repeat",
+    "kind": "still",
+    "file": "plates/f401fe47766e8834.webp",
+    "thumb": "thumbs/f401fe47766e8834.webp",
+    "source": "public/assets/BG_1-CzHu5YS5.webp"
+  },
+  {
+    "id": "mi-bg-a9d9839530939d3f",
+    "page": "CCP portal",
+    "name": "Yellow texture",
+    "kind": "still",
+    "file": "plates/a9d9839530939d3f.webp",
+    "thumb": "thumbs/a9d9839530939d3f.webp",
+    "source": "public/assets/yellowbg-yxfyB3Ek.webp"
+  },
+  {
+    "id": "mi-bg-24974e12728ee325",
+    "page": "Registration",
+    "name": "Modal backdrop",
+    "kind": "still",
+    "file": "plates/24974e12728ee325.webp",
+    "thumb": "thumbs/24974e12728ee325.webp",
+    "source": "public/assets/registrationbg-a2MQ4gf1.webp"
+  },
+  {
+    "id": "mi-bg-ddd5fcd00d8d64de",
+    "page": "Accommodation",
+    "name": "Intro \u00b7 mobile",
+    "kind": "still",
+    "file": "plates/ddd5fcd00d8d64de.webp",
+    "thumb": "thumbs/ddd5fcd00d8d64de.webp",
+    "source": "public/assets/m-intro-D43Fvfa3.webp"
+  },
+  {
+    "id": "mi-bg-8ef57e283fbc52e9",
+    "page": "Accommodation",
+    "name": "Intro \u00b7 desktop",
+    "kind": "still",
+    "file": "plates/8ef57e283fbc52e9.webp",
+    "thumb": "thumbs/8ef57e283fbc52e9.webp",
+    "source": "public/assets/d-intro-Cok9WTWo.webp"
+  },
+  {
+    "id": "mi-bg-25a4ff75cfab9a4e",
+    "page": "Accommodation",
+    "name": "Process \u00b7 mobile",
+    "kind": "still",
+    "file": "plates/25a4ff75cfab9a4e.webp",
+    "thumb": "thumbs/25a4ff75cfab9a4e.webp",
+    "source": "public/assets/m-process-D1upvJMF.webp"
+  },
+  {
+    "id": "mi-bg-ff97fb38ccf31d25",
+    "page": "Accommodation",
+    "name": "Process \u00b7 desktop",
+    "kind": "still",
+    "file": "plates/ff97fb38ccf31d25.webp",
+    "thumb": "thumbs/ff97fb38ccf31d25.webp",
+    "source": "public/assets/d-process-Bh8GttLV.webp"
+  },
+  {
+    "id": "mi-bg-5afb48af724781fe",
+    "page": "Accommodation",
+    "name": "Arrival \u00b7 mobile",
+    "kind": "still",
+    "file": "plates/5afb48af724781fe.webp",
+    "thumb": "thumbs/5afb48af724781fe.webp",
+    "source": "public/assets/m-arrival-CaHyFl4w.webp"
+  },
+  {
+    "id": "mi-bg-7da3e2ae2672a552",
+    "page": "Accommodation",
+    "name": "Arrival \u00b7 desktop",
+    "kind": "still",
+    "file": "plates/7da3e2ae2672a552.webp",
+    "thumb": "thumbs/7da3e2ae2672a552.webp",
+    "source": "public/assets/d-arrival-CLEeqPQo.webp"
+  },
+  {
+    "id": "mi-bg-f80ab54846187b28",
+    "page": "Accommodation",
+    "name": "Fees \u00b7 mobile",
+    "kind": "still",
+    "file": "plates/f80ab54846187b28.webp",
+    "thumb": "thumbs/f80ab54846187b28.webp",
+    "source": "public/assets/m-fees-C3aMH_Av.webp"
+  },
+  {
+    "id": "mi-bg-a32c0b7658ade63d",
+    "page": "Accommodation",
+    "name": "Fees \u00b7 desktop",
+    "kind": "still",
+    "file": "plates/a32c0b7658ade63d.webp",
+    "thumb": "thumbs/a32c0b7658ade63d.webp",
+    "source": "public/assets/d-fees-CkQ-CBZM.webp"
+  },
+  {
+    "id": "mi-bg-5442af26e6136a76",
+    "page": "Accommodation",
+    "name": "Lost \u00b7 mobile",
+    "kind": "still",
+    "file": "plates/5442af26e6136a76.webp",
+    "thumb": "thumbs/5442af26e6136a76.webp",
+    "source": "public/assets/m-lost-UM_1cLda.webp"
+  },
+  {
+    "id": "mi-bg-feda9fe8e0344092",
+    "page": "Accommodation",
+    "name": "Lost \u00b7 desktop",
+    "kind": "still",
+    "file": "plates/feda9fe8e0344092.webp",
+    "thumb": "thumbs/feda9fe8e0344092.webp",
+    "source": "public/assets/d-lost-Y7g9GJas.webp"
+  },
+  {
+    "id": "mi-bg-c01db8e5a9092530",
+    "page": "Accommodation",
+    "name": "FAQ \u00b7 mobile",
+    "kind": "still",
+    "file": "plates/c01db8e5a9092530.webp",
+    "thumb": "thumbs/c01db8e5a9092530.webp",
+    "source": "public/assets/m-faq-DdUWXY_t.webp"
+  },
+  {
+    "id": "mi-bg-c7041891eea4063b",
+    "page": "Accommodation",
+    "name": "FAQ \u00b7 desktop",
+    "kind": "still",
+    "file": "plates/c7041891eea4063b.webp",
+    "thumb": "thumbs/c7041891eea4063b.webp",
+    "source": "public/assets/d-faq-C1ZPAn5h.webp"
+  },
+  {
+    "id": "mi-bg-8e9ba0803f7cf4d5",
+    "page": "Accommodation",
+    "name": "Contact \u00b7 mobile",
+    "kind": "still",
+    "file": "plates/8e9ba0803f7cf4d5.webp",
+    "thumb": "thumbs/8e9ba0803f7cf4d5.webp",
+    "source": "public/assets/m-contact-DmaaOHob.webp"
+  },
+  {
+    "id": "mi-bg-108c71cc2fe8c7ca",
+    "page": "Accommodation",
+    "name": "Contact \u00b7 desktop",
+    "kind": "still",
+    "file": "plates/108c71cc2fe8c7ca.webp",
+    "thumb": "thumbs/108c71cc2fe8c7ca.webp",
+    "source": "public/assets/d-contact-JRQ1Mq8O.webp"
+  },
+  {
+    "id": "mi-motion-city-desktop",
+    "page": "Multicities",
+    "name": "Moving skyline \u00b7 desktop",
+    "kind": "motion study",
+    "file": "mood-studio/motion/city-desktop.webm",
+    "thumb": "mood-studio/motion/city-desktop.webp",
+    "source": "StampHero \u00b7 scroll-monuments"
+  },
+  {
+    "id": "mi-motion-city-mobile",
+    "page": "Multicities",
+    "name": "Moving skyline \u00b7 mobile",
+    "kind": "motion study",
+    "file": "mood-studio/motion/city-mobile.webm",
+    "thumb": "mood-studio/motion/city-mobile.webp",
+    "source": "StampHero \u00b7 scroll-monuments"
+  },
+  {
+    "id": "mi-motion-spotlight",
+    "page": "Contingent leader",
+    "name": "Moving spotlight",
+    "kind": "motion study",
+    "file": "mood-studio/motion/spotlight.webm",
+    "thumb": "mood-studio/motion/spotlight.webp",
+    "source": "SpotlightHero \u00b7 pointer mask"
+  },
+  {
+    "id": "mi-motion-home-sheet",
+    "page": "Home",
+    "name": "Scrolling texture study",
+    "kind": "motion study",
+    "file": "mood-studio/motion/home-sheet.webm",
+    "thumb": "mood-studio/motion/home-sheet.webp",
+    "source": "HomePage \u00b7 repeating long background"
+  },
+  {
+    "id": "mi-motion-iap-sheet",
+    "page": "Indigo Art Project",
+    "name": "Layered scroll study",
+    "kind": "motion study",
+    "file": "mood-studio/motion/iap-sheet.webm",
+    "thumb": "mood-studio/motion/iap-sheet.webp",
+    "source": "IAPPage \u00b7 BG_LAYERS"
+  }
+]

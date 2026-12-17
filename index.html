@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Living World Library</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mood-studio/fonts.css">
+  <script defer src="scenes.js"></script>
+  <script defer src="mood-scenes.js"></script>
+  <script defer src="shopify-scenes.js"></script>
+  <script defer src="mood-studio/type-effects.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Living World Library home">
+        <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><path d="m5 15 13-7 13 7-13 7z"/><path d="m5 20 13 7 13-7M5 25l13 7 13-7" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Living World
+      </a>
+      <nav aria-label="Library sections">
+        <button id="platesTab" class="tab active">Art plates</button>
+        <button id="scenesTab" class="tab">Scene recipes</button>
+        <button id="backgroundsTab" class="tab">Backgrounds</button>
+        <button id="fontsTab" class="tab">Fonts</button>
+        <button id="savedTab" class="tab">Saved</button>
+      </nav>
+      <details class="notes">
+        <summary>Notes</summary>
+        <div class="popover">
+          <a href="docs/Yugaantar-Architecture.md" target="_blank" rel="noopener">Yugaantar</a>
+          <a href="docs/Mood-Indigo-Architecture.md" target="_blank" rel="noopener">Mood Indigo</a>
+          <a href="docs/Shopify-Architecture.md" target="_blank" rel="noopener">Shopify clone</a>
+        </div>
+      </details>
+    </div>
+  </header>
+  <main id="top">
+    <section class="library-head" aria-labelledby="title">
+      <h1 id="title">Reference library</h1>
+      <div class="toolbar">
+        <label class="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          <input id="search" type="search" placeholder="Search artwork, scenes, or tools…" aria-label="Search library">
+        </label>
+        <label class="category-select">Category <select id="categorySelect" aria-label="Filter by category"><option>All</option></select></label>
+        <details id="previewSettings" class="settings" hidden>
+          <summary>Preview settings</summary>
+          <div class="popover">
+            <label class="setting-row">Palette <select id="palette" aria-label="Preview palette"><option>Dusk</option><option>Lagoon</option><option>Solar</option></select></label>
+            <button id="motion" class="control" aria-pressed="true">Pause motion</button>
+          </div>
+        </details>
+      </div>
+      <label id="specimenField" class="specimen-field" hidden>Preview text
+        <input id="specimen" type="text" value="Mood Indigo" maxlength="60">
+      </label>
+      <div class="collections" id="collection" role="group" aria-label="Reference collection">
+        <button class="collection active" data-collection="All" aria-pressed="true">All collections</button>
+        <button class="collection" data-collection="Yugaantar" aria-pressed="false">Yugaantar</button>
+        <button class="collection" data-collection="Mood Indigo" aria-pressed="false">Mood Indigo</button>
+        <button class="collection" data-collection="Shopify clone" aria-pressed="false">Shopify</button>
+      </div>
+      <div id="backupControls" class="collections" hidden>
+        <button id="exportBackup" class="control">Export saved items</button>
+        <button id="importBackup" class="control">Import saved items</button>
+        <input id="backupFile" type="file" accept="application/json,.json" hidden>
+      </div>
+    </section>
+    <section aria-label="References">
+      <div class="result-line"><span id="count" aria-live="polite"></span></div>
+      <div id="grid" class="grid"></div>
+      <div class="more-wrap"><button id="more" class="control" hidden>Load more</button></div>
+    </section>
+  </main>
+  <aside id="tray" class="tray" hidden><span id="trayCount"></span><button id="clear" class="control">Clear</button><button id="brief" class="primary">Build prompt</button></aside>
+  <dialog id="detail"><div class="dialog-inner"><button class="close" data-close="detail" aria-label="Close">×</button><div id="detailBody"></div></div></dialog>
+  <dialog id="briefDialog"><div class="dialog-inner"><button class="close" data-close="briefDialog" aria-label="Close">×</button>
+    <h2>Build a prompt</h2>
+    <label class="field">Project or theme<input id="theme" placeholder="e.g. underwater research archive"></label>
+    <label class="field">Prompt<textarea id="briefText" rows="12"></textarea></label>
+    <button id="copyBrief" class="primary">Copy prompt</button>
+  </div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

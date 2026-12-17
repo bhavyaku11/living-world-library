@@ -1,0 +1,12 @@
+{
+  "name": "Living World Library",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "forwardPorts": [8765],
+  "portsAttributes": {
+    "8765": {
+      "label": "Living World Library",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postStartCommand": "nohup python3 serve.py > /tmp/living-world-library.log 2>&1 &"
+}

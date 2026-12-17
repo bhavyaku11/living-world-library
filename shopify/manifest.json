@@ -1,0 +1,44 @@
+[
+  {
+    "id": "d1059e691b437ea2",
+    "kind": "model",
+    "file": "assets/EW26_Developer_251207v5_compressed-optimized.glb",
+    "name": "EW26 Developer 251207v5 compressed optimized"
+  },
+  {
+    "id": "d755bd7d0a3fc4dc",
+    "kind": "model",
+    "file": "assets/EW26_Hero_251207v3_compressed-optimized.glb",
+    "name": "EW26 Hero 251207v3 compressed optimized"
+  },
+  {
+    "id": "f72cf0b16471fef4",
+    "kind": "texture",
+    "file": "assets/Developer_FG_colored.webp",
+    "name": "Developer FG colored"
+  },
+  {
+    "id": "ff699456f05e083e",
+    "kind": "texture",
+    "file": "assets/Developer_bg_diffuse-optimized.ktx2",
+    "name": "Developer bg diffuse optimized"
+  },
+  {
+    "id": "a4f1c703746877ba",
+    "kind": "texture",
+    "file": "assets/Hero-bg-hires-optimized.ktx2",
+    "name": "Hero bg hires optimized"
+  },
+  {
+    "id": "a28eb7e5539c5e15",
+    "kind": "texture",
+    "file": "assets/mud_normal.jpg",
+    "name": "mud normal"
+  },
+  {
+    "id": "82f624472ce55970",
+    "kind": "texture",
+    "file": "assets/studio_small_09_1k.pmrem.ktx2",
+    "name": "studio small 09 1k.pmrem"
+  }
+]

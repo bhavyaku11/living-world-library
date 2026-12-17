@@ -1,0 +1,362 @@
+[
+  {
+    "id": "mi-font-anton",
+    "name": "Anton",
+    "family": "MI Anton",
+    "category": "Condensed",
+    "source": "https://fonts.googleapis.com/css2?family=Anton&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/8c9e82197ffff5bb01.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-bungee",
+    "name": "Bungee",
+    "family": "MI Bungee",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Bungee&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/3aac0b24b00d44ca9a.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-chewy",
+    "name": "Chewy",
+    "family": "MI Chewy",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Chewy&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/ad50d96bd9ec72638c.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-permanent-marker",
+    "name": "Permanent Marker",
+    "family": "MI Permanent Marker",
+    "category": "Handwritten",
+    "source": "https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/58ea338e63c56ff726.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-work-sans",
+    "name": "Work Sans",
+    "family": "MI Work Sans",
+    "category": "Sans serif",
+    "source": "https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;700&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/817c6cfc2c2585989d.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-bitcount-grid-double-ink",
+    "name": "Bitcount Grid Double Ink",
+    "family": "MI Bitcount Grid Double Ink",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double+Ink:wght@100..900&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/9b0756afb043959197.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-bitcount-single",
+    "name": "Bitcount Single",
+    "family": "MI Bitcount Single",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/622a7ce641b8f2e098.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-black-ops-one",
+    "name": "Black Ops One",
+    "family": "MI Black Ops One",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/e187aefaba84c69dd4.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-rampart-one",
+    "name": "Rampart One",
+    "family": "MI Rampart One",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Rampart+One&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/65d3ef465c17572a1b.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-lacquer",
+    "name": "Lacquer",
+    "family": "MI Lacquer",
+    "category": "Handwritten",
+    "source": "https://fonts.googleapis.com/css2?family=Lacquer&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/e957297ab08b153942.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-bungee-spice",
+    "name": "Bungee Spice",
+    "family": "MI Bungee Spice",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Bungee+Spice&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/892b1ebc6f44411308.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-creepster",
+    "name": "Creepster",
+    "family": "MI Creepster",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Creepster&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/756fa990e73be39447.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-rubik-beastly",
+    "name": "Rubik Beastly",
+    "family": "MI Rubik Beastly",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Rubik+Beastly&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/981ceade992ae594ac.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-albert-sans",
+    "name": "Albert Sans",
+    "family": "MI Albert Sans",
+    "category": "Sans serif",
+    "source": "https://fonts.googleapis.com/css2?family=Albert+Sans&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/4c9af6c61c5bf4ab8c.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-bbh-hegarty",
+    "name": "BBH Hegarty",
+    "family": "MI BBH Hegarty",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/0a16052163b013d5c8.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-league-gothic",
+    "name": "League Gothic",
+    "family": "MI League Gothic",
+    "category": "Condensed",
+    "source": "https://fonts.googleapis.com/css2?family=League+Gothic&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/f7d9a7280076e9c80c.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-outfit",
+    "name": "Outfit",
+    "family": "MI Outfit",
+    "category": "Sans serif",
+    "source": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/836b5877f0891ac748.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-oswald",
+    "name": "Oswald",
+    "family": "MI Oswald",
+    "category": "Condensed",
+    "source": "https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/b2de6009fc8df8a89c.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-over-the-rainbow",
+    "name": "Over the Rainbow",
+    "family": "MI Over the Rainbow",
+    "category": "Handwritten",
+    "source": "https://fonts.googleapis.com/css2?family=Over+the+Rainbow&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/08e335d229d6f90271.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-rowdies",
+    "name": "Rowdies",
+    "family": "MI Rowdies",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Rowdies&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/080a5365acb351f012.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-poppins",
+    "name": "Poppins",
+    "family": "MI Poppins",
+    "category": "Sans serif",
+    "source": "https://fonts.googleapis.com/css2?family=Poppins&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/e66aca3b1b314b638d.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-aclonica",
+    "name": "Aclonica",
+    "family": "MI Aclonica",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Aclonica&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/75105b3563a0513710.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-alan-sans",
+    "name": "Alan Sans",
+    "family": "MI Alan Sans",
+    "category": "Sans serif",
+    "source": "https://fonts.googleapis.com/css2?family=Alan+Sans&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/5ee05e6d8924363b6f.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-climate-crisis",
+    "name": "Climate Crisis",
+    "family": "MI Climate Crisis",
+    "category": "Display",
+    "source": "https://fonts.googleapis.com/css2?family=Climate+Crisis&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/e3ceae353d30645935.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-meie-script",
+    "name": "Meie Script",
+    "family": "MI Meie Script",
+    "category": "Handwritten",
+    "source": "https://fonts.googleapis.com/css2?family=Meie+Script&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/46dc5df8e6ebcd2eca.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-nunito-sans",
+    "name": "Nunito Sans",
+    "family": "MI Nunito Sans",
+    "category": "Sans serif",
+    "source": "https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/16838be1ea2152961f.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-anek-devanagari",
+    "name": "Anek Devanagari",
+    "family": "MI Anek Devanagari",
+    "category": "Sans serif",
+    "source": "https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@400;700&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/d0071c5e00d99ec2de.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-author",
+    "name": "Author",
+    "family": "MI Author",
+    "category": "Sans serif",
+    "source": "https://api.fontshare.com/v2/css?f[]=author@300,400,600,700&display=swap",
+    "license": "Check provider license before redistribution.",
+    "file": "mood-studio/fonts/72ae935b288775e063.woff2",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-owners-xlight",
+    "name": "Owners XLight",
+    "family": "MI Owners XLight",
+    "category": "Condensed",
+    "source": "Local project: public/assets/OwnersTRIALXNarrow-XLight-BF64361ef4a8744-po-6bIKC.otf",
+    "license": "Local reference. Owners files are marked TRIAL; verify licensing before use.",
+    "file": "mood-studio/fonts/OwnersTRIALXNarrow-XLight-BF64361ef4a8744-po-6bIKC.otf",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-owners-regular",
+    "name": "Owners Regular",
+    "family": "MI Owners Regular",
+    "category": "Condensed",
+    "source": "Local project: public/assets/OwnersTRIALXNarrow-Regular-BF64361ef4858e4-D2E-z5Lp.otf",
+    "license": "Local reference. Owners files are marked TRIAL; verify licensing before use.",
+    "file": "mood-studio/fonts/OwnersTRIALXNarrow-Regular-BF64361ef4858e4-D2E-z5Lp.otf",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-owners-medium",
+    "name": "Owners Medium",
+    "family": "MI Owners Medium",
+    "category": "Condensed",
+    "source": "Local project: public/assets/OwnersTRIALXNarrow-Medium-BF64361ef56d2ee-CpVK62-m.otf",
+    "license": "Local reference. Owners files are marked TRIAL; verify licensing before use.",
+    "file": "mood-studio/fonts/OwnersTRIALXNarrow-Medium-BF64361ef56d2ee-CpVK62-m.otf",
+    "weight": 500
+  },
+  {
+    "id": "mi-font-owners-bold",
+    "name": "Owners Bold",
+    "family": "MI Owners Bold",
+    "category": "Condensed",
+    "source": "Local project: public/assets/OwnersTRIALXNarrow-Bold-BF64361ef52c32a-CrGyHhMl.otf",
+    "license": "Local reference. Owners files are marked TRIAL; verify licensing before use.",
+    "file": "mood-studio/fonts/OwnersTRIALXNarrow-Bold-BF64361ef52c32a-CrGyHhMl.otf",
+    "weight": 700
+  },
+  {
+    "id": "mi-font-owners-black",
+    "name": "Owners Black",
+    "family": "MI Owners Black",
+    "category": "Condensed",
+    "source": "Local project: public/assets/OwnersTRIALXNarrow-Black-BF64361ef4cc588-vP3tkE1C.otf",
+    "license": "Local reference. Owners files are marked TRIAL; verify licensing before use.",
+    "file": "mood-studio/fonts/OwnersTRIALXNarrow-Black-BF64361ef4cc588-vP3tkE1C.otf",
+    "weight": 900
+  },
+  {
+    "id": "mi-font-nohemi-light",
+    "name": "Nohemi Light",
+    "family": "MI Nohemi Light",
+    "category": "Sans serif",
+    "source": "Local project: public/assets/Nohemi-Light-BF6438cc5702321-CYgpOFaw.woff",
+    "license": "Verify font license before reuse.",
+    "file": "mood-studio/fonts/Nohemi-Light-BF6438cc5702321-CYgpOFaw.woff",
+    "weight": 300
+  },
+  {
+    "id": "mi-font-nohemi-regular",
+    "name": "Nohemi Regular",
+    "family": "MI Nohemi Regular",
+    "category": "Sans serif",
+    "source": "Local project: public/assets/Nohemi-Regular-BF6438cc4d0e493-BKuP2Jz0.ttf",
+    "license": "Verify font license before reuse.",
+    "file": "mood-studio/fonts/Nohemi-Regular-BF6438cc4d0e493-BKuP2Jz0.ttf",
+    "weight": 400
+  },
+  {
+    "id": "mi-font-nohemi-semibold",
+    "name": "Nohemi SemiBold",
+    "family": "MI Nohemi SemiBold",
+    "category": "Sans serif",
+    "source": "Local project: public/assets/Nohemi-SemiBold-BF6438cc588b5e5-CBVZMR4K.otf",
+    "license": "Verify font license before reuse.",
+    "file": "mood-studio/fonts/Nohemi-SemiBold-BF6438cc588b5e5-CBVZMR4K.otf",
+    "weight": 600
+  }
+]
