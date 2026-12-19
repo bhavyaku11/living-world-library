@@ -1,5 +1,6 @@
 """Build a private local catalog from the Yugaantar art directory.
 
+
 Requires Pillow only when rebuilding thumbnails. The gallery itself needs Python 3.
 """
 from pathlib import Path
